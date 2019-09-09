@@ -8,8 +8,8 @@
 *  这里选择版本4.4的 [CDT 8.6.0 for Eclipse Luna](https://www.eclipse.org/downloads/packages/release/luna/sr2/eclipse-ide-cc-developers)进行安装。
 ## 2. 安装Zylin Embedded CDT
 *  打开Eclipse，选择菜单“Help-->Install New Software...”，点击“Work with:”后面的“Add”按键，添加插件名称与地址：
-
-Name: Zylin
-Location：http://opensource.zylin.com/zylincdt/
-
-随后选择弹出的 Zylin Embedded CDT 并安装。
+  ```  
+  Name: Zylin  
+  Location：http://opensource.zylin.com/zylincdt/  
+  ```  
+  随后选择弹出的 Zylin Embedded CDT 并安装。
